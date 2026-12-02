@@ -13,9 +13,9 @@
 namespace sdk {
 
     // ---- Process targeting ---------------------------------------------------
-    inline constexpr const wchar_t* kProcessName = L"RobRun.exe";
-    inline constexpr const wchar_t* kWindowName  = L"Rob Run";          // visible window title; adjust if different
-    inline constexpr const wchar_t* kMainModule  = L"RobRun.exe";       // module whose base we anchor offsets to
+    inline constexpr const wchar_t* kProcessName = L"ROB RUN.exe";
+    inline constexpr const wchar_t* kWindowName  = L"ROB RUN";          // visible window title; adjust if different
+    inline constexpr const wchar_t* kMainModule  = L"ROB RUN.exe;       // module whose base we anchor offsets to
 
     // ---- Module-relative offsets --------------------------------------------
     // Resolved as: moduleBase + offset -> (optional pointer chain) -> value
